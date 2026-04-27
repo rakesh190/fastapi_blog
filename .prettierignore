@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+build
+__pycache__
+
+# Environment
+.venv
+venv
+.env
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+
+# Python
+*.pyc
+*.pyo
+*.egg-info
+
+# Other
+.git
+.gitignore
